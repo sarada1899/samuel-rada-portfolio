@@ -1,0 +1,79 @@
+.contact {
+  max-width: 900px;
+}
+
+.head {
+  margin-bottom: 18px;
+}
+
+.kicker {
+  font-size: 12px;
+  letter-spacing: 2.5px;
+  color: rgba(215, 215, 255, 0.7);
+}
+
+.title {
+  font-size: 38px;
+  margin: 0;
+}
+
+.subtitle {
+  margin-top: 12px;
+  max-width: 720px;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: rgba(215, 215, 255, 0.85);
+}
+
+.card {
+  margin-top: 18px;
+  background: rgba(36, 27, 63, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 22px;
+  backdrop-filter: blur(10px);
+}
+
+.items {
+  display: grid;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 12px;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-1px);
+}
+
+.item img {
+  width: 28px;
+  height: 28px;
+  filter: drop-shadow(0 6px 14px rgba(0,0,0,.35));
+}
+
+.label {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(215, 215, 255, 0.7);
+}
+
+.value {
+  margin: 2px 0 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+@media (max-width: 980px) {
+  .title {
+    font-size: 32px;
+  }
+}

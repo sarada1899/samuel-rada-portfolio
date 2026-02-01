@@ -1,0 +1,17 @@
+<div class="backdrop" (click)="closeModal()">
+  <div class="modal" (click)="$event.stopPropagation()">
+
+    <button class="closeBtn" (click)="closeModal()">✕</button>
+
+    <div class="videoWrapper">
+      <iframe
+        [src]="safeUrl"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</div>
+

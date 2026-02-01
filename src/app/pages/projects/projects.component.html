@@ -1,0 +1,121 @@
+<section class="projects">
+  <header class="head">
+    <h1 class="title">Selected Projects</h1>
+    <p class="subtitle">
+      A selection of backend-focused and full-stack projects showcasing
+      real-world problem solving, clean architecture, and measurable impact.
+    </p>
+  </header>
+
+  <div class="grid">
+
+    <!-- ================= TRADING ================= -->
+    <article class="card">
+      <h2 class="projectTitle">Trading Automation System</h2>
+
+      <p class="meta"><strong>Role:</strong> Full-Stack Developer</p>
+      <p class="meta"><strong>Stack:</strong> Java, Spring Boot, Angular, MySQL</p>
+
+      <ul class="bullets">
+        <li>Designed and implemented REST APIs for automated trading workflows.</li>
+        <li>Improved trader efficiency by <strong>45%</strong> through automation.</li>
+        <li>Implemented JWT-based authentication and secure backend practices.</li>
+        <li>Optimized database queries to improve performance and reliability.</li>
+      </ul>
+
+      <div class="actions">
+        <button
+          class="btn ghost"
+          (click)="toggleVideo('trading')">
+          ▶ Watch Demo
+        </button>
+
+        <span class="private">
+          Private repository — available upon request
+        </span>
+      </div>
+
+      <div
+        class="videoInline"
+        *ngIf="openedProject === 'trading'">
+        <iframe
+          src="https://www.youtube.com/embed/_ijbAuboJc4"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </article>
+
+    <!-- ================= INVENTORY ================= -->
+    <article class="card">
+      <h2 class="projectTitle">Inventory Management Platform</h2>
+
+      <p class="meta"><strong>Role:</strong> Full-Stack Developer</p>
+      <p class="meta"><strong>Stack:</strong> Java, Spring Boot, Angular, PostgreSQL</p>
+
+      <ul class="bullets">
+        <li>Built a scalable inventory and sales management system.</li>
+        <li>Increased operational productivity by <strong>60%</strong>.</li>
+        <li>Implemented role-based access control and secure APIs.</li>
+        <li>Designed modular frontend architecture with Angular.</li>
+      </ul>
+
+      <div class="actions">
+        <button
+          class="btn ghost"
+          (click)="toggleVideo('inventory')">
+          ▶ Watch Demo
+        </button>
+
+        <span class="private">
+          Private repository — available upon request
+        </span>
+      </div>
+
+      <div
+        class="videoInline"
+        *ngIf="openedProject === 'inventory'">
+        <iframe
+          src="https://www.youtube.com/embed/co2LKPxVUvk"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </article>
+
+    <!-- ================= VIDEOGAME ================= -->
+    <article class="card">
+      <h2 class="projectTitle">Java Video Game Project</h2>
+
+      <p class="meta"><strong>Role:</strong> Java Developer</p>
+      <p class="meta"><strong>Stack:</strong> Java, OOP, Game Logic</p>
+
+      <ul class="bullets">
+        <li>Developed a Java-based video game applying OOP principles.</li>
+        <li>Implemented structured game logic and state management.</li>
+        <li>Focused on clean code organization and maintainability.</li>
+        <li>Applied problem-solving and algorithmic thinking.</li>
+      </ul>
+
+      <div class="actions">
+        <button
+          class="btn ghost"
+          (click)="toggleVideo('videogame')">
+          ▶ Watch Demo
+        </button>
+
+        <span class="private">
+          Source code available upon request
+        </span>
+      </div>
+
+      <div
+        class="videoInline"
+        *ngIf="openedProject === 'videogame'">
+        <iframe
+          src="https://www.youtube.com/embed/TU9pezB0dtk?mute=1"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </article>
+
+  </div>
+</section>
